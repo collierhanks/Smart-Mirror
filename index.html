@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Mirror</title>
+    <style>
+        body {
+            background: black;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .temp {
+            font-size: 48px;
+        }
+
+        .desc {
+            font-size: 30px;
+        }
+
+        img {
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>{{ city }}</h1>
+
+    <img src="http://openweathermap.org/img/wn/{{ icon }}@2x.png">
+
+    <div class="temp">{{ temp }}°F</div>
+    <div class="desc">{{ desc }}</div>
+
+</body>
+</html>
